@@ -1,0 +1,15 @@
+E:\Console App\LaunchWindowsDriverApplication\bin\Release\net8.0\LaunchWindowsDriverApplication.exe
+E:\Console App\LaunchWindowsDriverApplication\bin\Release\net8.0\LaunchWindowsDriverApplication.deps.json
+E:\Console App\LaunchWindowsDriverApplication\bin\Release\net8.0\LaunchWindowsDriverApplication.runtimeconfig.json
+E:\Console App\LaunchWindowsDriverApplication\bin\Release\net8.0\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\bin\Release\net8.0\LaunchWindowsDriverApplication.pdb
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.AssemblyInfoInputs.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.AssemblyInfo.cs
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.csproj.CoreCompileInputs.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.sourcelink.json
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\refint\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.pdb
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\LaunchWindowsDriverApplication.genruntimeconfig.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Release\net8.0\ref\LaunchWindowsDriverApplication.dll

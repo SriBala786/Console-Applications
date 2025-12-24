@@ -1,0 +1,30 @@
+E:\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.exe
+E:\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.deps.json
+E:\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.runtimeconfig.json
+E:\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.pdb
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.AssemblyInfoInputs.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.AssemblyInfo.cs
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.csproj.CoreCompileInputs.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.sourcelink.json
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\refint\LaunchWindowsDriverApplication.dll
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.pdb
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.genruntimeconfig.cache
+E:\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\ref\LaunchWindowsDriverApplication.dll
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.exe
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.deps.json
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.runtimeconfig.json
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.dll
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\bin\Debug\net8.0\LaunchWindowsDriverApplication.pdb
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.AssemblyInfoInputs.cache
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.AssemblyInfo.cs
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.csproj.CoreCompileInputs.cache
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.sourcelink.json
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.dll
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\refint\LaunchWindowsDriverApplication.dll
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.pdb
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\LaunchWindowsDriverApplication.genruntimeconfig.cache
+E:\ISBR-Workspace\GR\GR AU\Testing\Files\JSON 2\Console App\LaunchWindowsDriverApplication\obj\Debug\net8.0\ref\LaunchWindowsDriverApplication.dll

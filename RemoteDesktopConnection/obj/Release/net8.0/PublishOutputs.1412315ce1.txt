@@ -1,0 +1,5 @@
+E:\Workspace Csharp\Connect RD\SchedulerRunner.exe
+E:\Workspace Csharp\Connect RD\SchedulerRunner.dll
+E:\Workspace Csharp\Connect RD\SchedulerRunner.deps.json
+E:\Workspace Csharp\Connect RD\SchedulerRunner.runtimeconfig.json
+E:\Workspace Csharp\Connect RD\SchedulerRunner.pdb

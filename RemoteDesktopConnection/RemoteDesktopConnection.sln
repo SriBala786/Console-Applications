@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34408.163
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoteDesktopConnection", "RemoteDesktopConnection.csproj", "{A9FB1E6F-4B9F-483C-9F61-648627E5FFAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9FB1E6F-4B9F-483C-9F61-648627E5FFAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9FB1E6F-4B9F-483C-9F61-648627E5FFAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9FB1E6F-4B9F-483C-9F61-648627E5FFAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9FB1E6F-4B9F-483C-9F61-648627E5FFAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {60BC43FB-FD0D-42DC-BFA9-D8F96D09412E}
+	EndGlobalSection
+EndGlobal

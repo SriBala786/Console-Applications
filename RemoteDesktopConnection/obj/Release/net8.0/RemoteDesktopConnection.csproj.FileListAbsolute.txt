@@ -1,0 +1,14 @@
+E:\Console App\RemoteDesktopConnection\bin\Release\net8.0\RemoteDesktopConnection.exe
+E:\Console App\RemoteDesktopConnection\bin\Release\net8.0\RemoteDesktopConnection.deps.json
+E:\Console App\RemoteDesktopConnection\bin\Release\net8.0\RemoteDesktopConnection.runtimeconfig.json
+E:\Console App\RemoteDesktopConnection\bin\Release\net8.0\RemoteDesktopConnection.dll
+E:\Console App\RemoteDesktopConnection\bin\Release\net8.0\RemoteDesktopConnection.pdb
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.GeneratedMSBuildEditorConfig.editorconfig
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.AssemblyInfoInputs.cache
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.AssemblyInfo.cs
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.csproj.CoreCompileInputs.cache
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.dll
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\refint\RemoteDesktopConnection.dll
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.pdb
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\RemoteDesktopConnection.genruntimeconfig.cache
+E:\Console App\RemoteDesktopConnection\obj\Release\net8.0\ref\RemoteDesktopConnection.dll

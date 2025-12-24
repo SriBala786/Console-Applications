@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "btz6wtHVb79q53ozEFS5z5Puit3geTi+zShAtJxa8NsK1ZoI9MsUcf95Xi9vxiMOsgeED6mGX9QxHFFW+w1bZQ==",
+  "success": true,
+  "projectFilePath": "E:\\Console App\\RemoteDesktopConnection\\RemoteDesktopConnection.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\8.0.1\\microsoft.netcore.app.runtime.win-x86.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\8.0.1\\microsoft.windowsdesktop.app.runtime.win-x86.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\8.0.1\\microsoft.aspnetcore.app.runtime.win-x86.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

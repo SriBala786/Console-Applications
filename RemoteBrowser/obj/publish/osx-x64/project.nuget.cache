@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "0+VXAa3/WjHE7Ib5kVQjDdor9Pn/mOJQsYcDTR6gckpSRtGNiiDM56/3MOWnJjuFepKdRgCEhL1sLCujKTlwBQ==",
+  "success": true,
+  "projectFilePath": "E:\\Console App\\RemoteBrowser\\RemoteBrowser.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\log4net\\3.2.0\\log4net.3.2.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.netcore.platforms\\2.0.0\\microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\system.configuration.configurationmanager\\4.5.0\\system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\system.security.accesscontrol\\4.5.0\\system.security.accesscontrol.4.5.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\system.security.permissions\\4.5.0\\system.security.permissions.4.5.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\system.security.principal.windows\\4.5.0\\system.security.principal.windows.4.5.0.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.netcore.app.runtime.osx-x64\\8.0.1\\microsoft.netcore.app.runtime.osx-x64.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.osx-x64\\8.0.1\\microsoft.aspnetcore.app.runtime.osx-x64.8.0.1.nupkg.sha512",
+    "C:\\Users\\Sri Balaji\\.nuget\\packages\\microsoft.netcore.app.host.osx-x64\\8.0.1\\microsoft.netcore.app.host.osx-x64.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

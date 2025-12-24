@@ -1,0 +1,5 @@
+E:\Workspace Csharp\WinAppDriverLauncher\LaunchWindowsDriverApplication.exe
+E:\Workspace Csharp\WinAppDriverLauncher\LaunchWindowsDriverApplication.dll
+E:\Workspace Csharp\WinAppDriverLauncher\LaunchWindowsDriverApplication.deps.json
+E:\Workspace Csharp\WinAppDriverLauncher\LaunchWindowsDriverApplication.runtimeconfig.json
+E:\Workspace Csharp\WinAppDriverLauncher\LaunchWindowsDriverApplication.pdb

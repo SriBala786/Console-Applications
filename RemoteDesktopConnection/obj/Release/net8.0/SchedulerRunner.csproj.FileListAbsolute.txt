@@ -1,0 +1,14 @@
+E:\Console App\SchedulerRunner\bin\Release\net8.0\SchedulerRunner.exe
+E:\Console App\SchedulerRunner\bin\Release\net8.0\SchedulerRunner.deps.json
+E:\Console App\SchedulerRunner\bin\Release\net8.0\SchedulerRunner.runtimeconfig.json
+E:\Console App\SchedulerRunner\bin\Release\net8.0\SchedulerRunner.dll
+E:\Console App\SchedulerRunner\bin\Release\net8.0\SchedulerRunner.pdb
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.GeneratedMSBuildEditorConfig.editorconfig
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.AssemblyInfoInputs.cache
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.AssemblyInfo.cs
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.csproj.CoreCompileInputs.cache
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.dll
+E:\Console App\SchedulerRunner\obj\Release\net8.0\refint\SchedulerRunner.dll
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.pdb
+E:\Console App\SchedulerRunner\obj\Release\net8.0\SchedulerRunner.genruntimeconfig.cache
+E:\Console App\SchedulerRunner\obj\Release\net8.0\ref\SchedulerRunner.dll
